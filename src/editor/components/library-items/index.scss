@@ -1,0 +1,25 @@
+.library-btn {
+  position: absolute;
+  top: 0;
+  left:0;
+  z-index: 100;
+}
+.libs-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+.lib-card {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  border: 1px solid #f5f0f0;
+  border-radius: 4px;
+  margin: 5px;
+  cursor: pointer;
+}
+.lib-card:hover {
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+}

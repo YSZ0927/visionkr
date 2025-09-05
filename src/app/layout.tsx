@@ -1,6 +1,7 @@
 import React from 'react';
 import { AntdRegistry } from '@ant-design/nextjs-registry';
 import '@ant-design/v5-patch-for-react-19';
+import './globals.scss'
 
 const RootLayout = ({ children }: React.PropsWithChildren) => (
   <html lang="en">
